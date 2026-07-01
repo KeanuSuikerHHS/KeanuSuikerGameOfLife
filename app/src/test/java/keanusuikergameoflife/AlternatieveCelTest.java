@@ -7,7 +7,7 @@ import static org.junit.jupiter.api.Assertions.*;
 import keanusuikergameoflife.Model.GameKlok;
 import keanusuikergameoflife.Model.SpeelVeld;
 
-class SpeelVeldCelType2Test {
+class AlternatieveCelTest {
 
     private SpeelVeld veld;
     private GameKlok klok;

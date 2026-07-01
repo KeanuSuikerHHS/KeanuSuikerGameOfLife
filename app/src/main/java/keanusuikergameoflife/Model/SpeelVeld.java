@@ -52,6 +52,8 @@ public class SpeelVeld implements TickListener {
 
     @Override
     public void onTick(int ticks) {
+
+        // kijkt naar alle buren van alle cellen en telt het op
         for(int i = 0; i < 1000; i++) {
             for(int j = 0; j < 1000; j++) {
                 Cel cel = cellen[i][j];
@@ -72,6 +74,8 @@ public class SpeelVeld implements TickListener {
                 }
                 
                 int totalBuren = conBuren + altBuren;
+
+                // Kijkt welke cellen moeten veranderen
                 
                 if (cel.getCelType() == 0) {
                     if (conBuren == 3) {
@@ -90,7 +94,7 @@ public class SpeelVeld implements TickListener {
                 }
             }
         }
-        
+        // veranderd alle cellen
         for(int i = 0; i < 1000; i++) {
             for(int j = 0; j < 1000; j++) {
                 cellen[i][j].setCelType(nextState[i][j]);
